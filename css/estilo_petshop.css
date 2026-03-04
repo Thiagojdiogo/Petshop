@@ -1,0 +1,103 @@
+body {
+  background: #fffdf2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  background: #878672;
+  color: whitesmoke;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+ul.menu {
+  background: #878672;
+  padding: 15px;
+  list-style: none;
+  text-align: left;
+  border-radius: 5px;
+}
+
+ul.menu li {
+  display: inline;
+  margin-right: 25px;
+}
+
+ul.menu li a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+ul.menu li a:hover {
+  color: #878672;
+  border-bottom: 2px solid white;
+}
+
+fieldset {
+  border: 3px solid #444;
+  border-radius: 15px;
+  background: white;
+  padding: 25px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 10px;
+  color: #444;
+}
+
+input#nome {
+  width: 95%;
+  padding: 12px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#banner {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+#rodape {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+table.tabela-horario {
+  margin: 40px auto;
+  border-collapse: collapse;
+  width: 70%;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  background-color: #fffdf2;
+}
+
+table.tabela-horario th {
+  background-color: #878672;
+  color: white;
+  padding: 14px;
+  text-align: center;
+}
+
+table.tabela-horario td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+table.tabela-horario tr:nth-child(even) {
+  background-color: #f5f0fb;
+}
